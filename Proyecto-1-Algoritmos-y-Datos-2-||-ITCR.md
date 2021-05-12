@@ -1,1 +1,3 @@
+
+###  Descripción del Problema
 Para este proyecto se nos indicó la implementación de un IDE para el pseudo lenguaje C! que tiene una sintaxis derivada del lenguaje C, sobre este debe de haber un flujo de datos constantes que nos permitan tener información clara sobre lo que sucede con el manejo de los diferentes tipos de datos que vayan a ser definidos con dentro del lenguaje y la interfaz, esta última es una estructura que nos permite un mayor control en cuanto al orden de los datos que se deban utilizar. 
