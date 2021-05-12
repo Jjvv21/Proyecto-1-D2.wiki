@@ -1,1 +1,1 @@
-Welcome to the Proyecto-1-D2 wiki!
+Para este proyecto se nos indicó la implementación de un IDE para el pseudo lenguaje C! que tiene una sintaxis derivada del lenguaje C, sobre este debe de haber un flujo de datos constantes que nos permitan tener información clara sobre lo que sucede con el manejo de los diferentes tipos de datos que vayan a ser definidos con el lenguaje establecido dentro de la interfaz que nos permite tener una estructura para un mayor control en cuanto al orden de los datos. 
